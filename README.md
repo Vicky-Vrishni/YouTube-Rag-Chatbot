@@ -131,6 +131,5 @@ The project uses ChromaDB to store and retrieve transcript embeddings.
 Yes. Install the dependencies, configure the required API keys and run the Streamlit application as described in the setup instructions.
 
 
-## Author
 
-Built by Vicky, Final-year B.Tech Information Technology student, GJU Hisar.
+Vikky, Final-year B.Tech Information Technology student, GJU Hisar.
